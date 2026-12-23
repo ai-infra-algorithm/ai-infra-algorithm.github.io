@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>一名热爱算法和系统的计算机小白！· 个人主页</title>
+  <meta
+    name="description"
+    content="聚焦 AI 系统优化和算法设计的大三本科生：Triton-CPU 编译器优化、ViRTA 多模态虚假信息检测与 SMNet 3D 肺结节检测。"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <!-- 左侧个人资料栏 -->
+    <aside class="sidebar">
+      <div class="profile-head">
+        <div class="avatar">
+          <img src="avatar.jpg" alt="个人头像" />
+        </div>
+
+        <div class="profile-info">
+          <div class="profile-name">一名热爱算法和系统的计算机小白！</div>
+          <div class="profile-badge">
+            <span class="badge-spark">✦</span>
+            <span>AI 系统优化 · 算法设计</span>
+          </div>
+          <div class="profile-stats">
+            <span>开源 <strong>3</strong></span>
+            <span class="stat-sep">|</span>
+            <span>SCI 在投 <strong>2</strong></span>
+            <span class="stat-sep">|</span>
+            <span>专利 <strong>2</strong></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 主操作按钮：一键复制邮箱 -->
+      <button
+        type="button"
+        class="primary-cta copy-email-btn"
+        data-email="wangsixuan709@gmail.com"
+      >
+        <span class="cta-icon">✉</span>
+        <span class="cta-text">复制邮箱 · wangsixuan709@gmail.com</span>
+      </button>
+
+      <!-- 图标快捷条 -->
+      <div class="social-row">
+        <a class="icon-btn" href="mailto:wangsixuan709@gmail.com" title="发送邮件">
+          <svg viewBox="0 0 20 20" fill="none"><path d="M3 5.5A1.5 1.5 0 0 1 4.5 4h11A1.5 1.5 0 0 1 17 5.5v9a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 3 14.5v9Z" stroke="currentColor" stroke-width="1.5"/><path d="m3.5 6 6.5 4.5L16.5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+        <a
+          class="icon-btn icon-btn-wide mono"
+          href="https://github.com/wangsixuan709-rgb"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="GitHub 主页"
+        >
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M10 2a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 10 2Z"/></svg>
+          <span>wangsixuan709-rgb</span>
+        </a>
+      </div>
+
+      <!-- 个人简介 -->
+      <div class="bio-block">
+        <p>
+          我是一名聚焦 <strong>AI 系统优化和算法设计的大三本科生</strong>，热爱探索如何在有限资源的硬件下提升模型的推理性能，目前正深入探索面向多 Agent 并发场景的本地推理优化与端云混合路由机制，希望和大佬们一起学习！
+        </p>
+      </div>
+
+      <!-- 实践与科研经历时间线（仅保留 3 项） -->
+      <div class="timeline-block">
+        <h2 class="sidebar-heading">实践与科研经历</h2>
+        <ul class="timeline-list">
+          <li>
+            <span class="tl-dot tl-dot-blue"></span>
+            <div class="tl-date mono">2026.09 – 2026.10</div>
+            <div class="tl-title">ViRTA · 第一作者</div>
+            <div class="tl-sub">VPRM + ATM 细粒度图文匹配虚假信息检测（SCI 在投）</div>
+          </li>
+          <li>
+            <span class="tl-dot tl-dot-purple"></span>
+            <div class="tl-date mono">2026.04 – 2026.08</div>
+            <div class="tl-title">杭州先进编译实验室 · 实习</div>
+            <div class="tl-sub">Triton-CPU MLIR 冗余访存消除 Pass 与 SVE 调优</div>
+          </li>
+          <li>
+            <span class="tl-dot tl-dot-teal"></span>
+            <div class="tl-date mono">2025.11 – 2026.03</div>
+            <div class="tl-title">SMNet · 学生第一作者</div>
+            <div class="tl-sub">Mamba + 多尺度特征聚合 3D 肺结节检测（SCI 在投）</div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- 技术栈小标签 -->
+      <div class="sidebar-tags-block">
+        <h2 class="sidebar-heading">技术栈</h2>
+        <div class="mini-tags mono">
+          <span>C++</span>
+          <span>Python</span>
+          <span>MLIR / LLVM</span>
+          <span>Triton</span>
+          <span>CUDA</span>
+          <span>PyTorch</span>
+          <span>Mamba</span>
+          <span>OpenMP</span>
+          <span>Linux</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 右侧主内容区 -->
+    <main class="main-area">
+      <!-- 顶部紫色欢迎主 Banner -->
+      <section class="welcome-banner" aria-label="欢迎横幅">
+        <div class="banner-deco" aria-hidden="true">
+          <span class="deco-sq sq-1"></span>
+          <span class="deco-sq sq-2"></span>
+          <span class="deco-sq sq-3"></span>
+          <span class="deco-sq sq-4"></span>
+        </div>
+        <div class="welcome-content">
+          <div class="welcome-eyebrow mono">WELCOME · AI SYSTEMS &amp; ALGORITHMS</div>
+          <h1 class="welcome-title" style="margin-bottom: 0;">欢迎来到我的个人介绍主界面</h1>
+        </div>
+      </section>
+
+      <!-- 分类 Tab 栏 -->
+      <nav class="tabs-bar" aria-label="内容分类">
+        <button type="button" class="tab-item active" data-filter="all">
+          全部 <span class="tab-count mono">4</span>
+        </button>
+        <button type="button" class="tab-item" data-filter="papers">
+          论文 <span class="tab-count mono">2</span>
+        </button>
+        <button type="button" class="tab-item" data-filter="projects">
+          开源项目 <span class="tab-count mono">1</span>
+        </button>
+        <button type="button" class="tab-item" data-filter="patents">
+          发明专利 <span class="tab-count mono">1</span>
+        </button>
+      </nav>
+
+      <!-- 双栏内容卡片面板 -->
+      <section class="content-columns" id="contentColumns">
+        <!-- 左栏：论文 -->
+        <div class="feed-panel" data-category="papers">
+          <div class="panel-header">
+            <div class="panel-title">
+              <span class="panel-icon icon-paper">📄</span>
+              <span>论文</span>
+            </div>
+            <span class="panel-count mono">2 ›</span>
+          </div>
+
+          <div class="feed-list">
+            <!-- 论文 1：ViRTA -->
+            <article class="paper-card" data-modal="modal-virta">
+              <div class="paper-thumb thumb-purple" aria-hidden="true">
+                <div class="thumb-lines">
+                  <span class="tl-h"></span>
+                  <span class="tl-p"></span>
+                  <span class="tl-p short"></span>
+                  <div class="thumb-chart">
+                    <i style="height:55%"></i>
+                    <i style="height:82%"></i>
+                    <i style="height:96%"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="paper-body">
+                <h3 class="item-title">
+                  ViRTA: Toward Reliable Token-Patch Matching for Multimodal Fake News Detection
+                </h3>
+                <div class="item-tags">
+                  <span class="meta-tag tag-purple">SCI 在投 · 第一作者</span>
+                  <span class="meta-tag">多模态</span>
+                  <span class="meta-tag">虚假信息</span>
+                  <span class="meta-tag tag-pytorch">
+                    <svg class="pytorch-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M16.92 7.08a7 7 0 1 1-9.9 0l4.95-4.95 1.41 1.41-4.95 4.95a5 5 0 1 0 7.08 0l1.41-1.41Z" fill="#EE4C2C"/>
+                      <circle cx="14.95" cy="5.1" r="1.25" fill="#EE4C2C"/>
+                    </svg>
+                    PyTorch
+                  </span>
+                </div>
+                <div class="item-footer mono">
+                  <span>PWR 66.0%</span>
+                  <a
+                    class="inline-link"
+                    href="https://github.com/wangsixuan709-rgb/ViRTA"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onclick="event.stopPropagation()"
+                  >
+                    GitHub ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 论文 2：SMNet -->
+            <article class="paper-card" data-modal="modal-smnet">
+              <div class="paper-thumb thumb-teal" aria-hidden="true">
+                <div class="thumb-lines">
+                  <span class="tl-h"></span>
+                  <span class="tl-p"></span>
+                  <span class="tl-p short"></span>
+                  <div class="thumb-grid">
+                    <i></i><i></i><i></i><i></i>
+                  </div>
+                </div>
+              </div>
+              <div class="paper-body">
+                <h3 class="item-title">
+                  SMNet: State Space-Enhanced Multi-Scale Feature Fusion Network for Pulmonary Nodule Detection in 3D Chest CT
+                </h3>
+                <div class="item-tags">
+                  <span class="meta-tag tag-teal">SCI 在投 · 学生一作</span>
+                  <span class="meta-tag">医学图像分割</span>
+                  <span class="meta-tag tag-pytorch">
+                    <svg class="pytorch-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M16.92 7.08a7 7 0 1 1-9.9 0l4.95-4.95 1.41 1.41-4.95 4.95a5 5 0 1 0 7.08 0l1.41-1.41Z" fill="#EE4C2C"/>
+                      <circle cx="14.95" cy="5.1" r="1.25" fill="#EE4C2C"/>
+                    </svg>
+                    PyTorch
+                  </span>
+                </div>
+                <div class="item-footer mono">
+                  <span>CPM 91.09</span>
+                  <a
+                    class="inline-link"
+                    href="https://github.com/wangsixuan709-rgb/tic_net"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onclick="event.stopPropagation()"
+                  >
+                    GitHub ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 右栏：开源项目与专利 -->
+        <div class="feed-panel" data-category="projects patents">
+          <div class="panel-header">
+            <div class="panel-title">
+              <span class="panel-icon icon-model">❖</span>
+              <span>开源项目与专利</span>
+            </div>
+            <span class="panel-count mono">2 ›</span>
+          </div>
+
+          <div class="feed-list">
+            <!-- 项目：Triton-CPU -->
+            <article class="repo-card" data-item-type="projects" data-modal="modal-triton">
+              <div class="repo-head">
+                <span class="repo-icon icon-indigo">M</span>
+                <h3 class="item-title">triton-cpu · ARM64 CPU 算子降级优化与精度修复</h3>
+              </div>
+              <div class="item-tags">
+                <span class="meta-tag tag-purple">杭州先进编译实验室</span>
+                <span class="meta-tag">C++ / MLIR</span>
+                <span class="meta-tag">冗余访存消除 Pass</span>
+                <span class="meta-tag">SVE / OpenMP</span>
+                <span class="meta-tag">Warm-up 评测</span>
+              </div>
+              <div class="item-footer mono">
+                <span>+80~135 GFLOPS · 100% 对齐</span>
+                <a
+                  class="inline-link"
+                  href="https://github.com/wangsixuan709-rgb/triton-cpu"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onclick="event.stopPropagation()"
+                >
+                  源码 ↗
+                </a>
+              </div>
+            </article>
+
+            <!-- 专利 -->
+            <article class="repo-card" data-item-type="patents">
+              <div class="repo-head">
+                <span class="repo-icon icon-slate">P</span>
+                <h3 class="item-title">发明专利 2 项</h3>
+              </div>
+              <div class="item-tags" style="margin-bottom: 0;">
+                <span class="meta-tag tag-purple">第一发明人</span>
+                <span class="meta-tag tag-teal">学生第一发明人</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- 详情弹窗：Triton-CPU -->
+  <div class="modal-backdrop" id="modal-triton" hidden>
+    <div class="modal-panel" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <div>
+          <div class="modal-eyebrow mono">杭州先进编译实验室 · 实习 · 2026.04 – 2026.08</div>
+          <h3>Triton-CPU：面向 ARM64 CPU 的算子降级优化与数值精度修复</h3>
+        </div>
+        <button type="button" class="modal-close" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body">
+        <p>
+          <strong>项目背景</strong>：基于 Triton + MLIR（<code>triton-shared</code>）构建面向 ARM64 CPU 的深度学习算子编译后端，针对降级与向量化阶段产生的冗余内存分配、拷贝及向量访存瓶颈进行系统优化。
+        </p>
+        <p>
+          <strong>MLIR 冗余访存消除 Pass 开发</strong>：基于 MLIR C++ 独立设计并实现 <code>EliminateRedundantMemrefCopy</code> 与 <code>EliminateRedundantVectorTransfers</code> 两个中端优化 Pass（约 1000 行 C++）。通过 <code>ReinterpretCast</code>/<code>SubView</code> 视图链分析、支配关系检查与 IR 提升（Hoisting），消除 <code>StructuredToMemref</code> 阶段多余的 <code>memref.alloc + copy</code>；结合 <code>ViewLikeOpInterface</code> 做读用户逃逸分析，消除向量化后的冗余 <code>vector.transfer_read/write</code>，并解决多类边界/掩码场景下的数值精度问题。
+        </p>
+        <p>
+          <strong>SVE 分块调优与运行时排障</strong>：在 SVE Transform Dialect 流水线中调整二级分块策略；排查并修复 CPU C++ Launcher（CPython 扩展 + OpenMP）中 <code>num_threads</code> 元数据解析缺陷及 <code>testing.py</code> 计时 Hook 误差；建立 3~5 步 Warm-up 标准化评测规范，并构建覆盖 10 类核心算子（GEMM/BMM/Reduce/Cumsum/Transpose 等）的端到端精度与性能回归验证集。
+        </p>
+        <p>
+          <strong>优化效果</strong>：多维度矩阵乘法 CPU 吞吐量净提升 <strong>80~135 GFLOPS</strong>，测试集全部算子与 PyTorch <strong>100% 精度对齐</strong>。
+        </p>
+      </div>
+      <div class="modal-footer">
+        <a class="inline-link mono" href="https://github.com/wangsixuan709-rgb/triton-cpu" target="_blank" rel="noopener noreferrer">
+          github.com/wangsixuan709-rgb/triton-cpu ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 详情弹窗：ViRTA -->
+  <div class="modal-backdrop" id="modal-virta" hidden>
+    <div class="modal-panel" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <div>
+          <div class="modal-eyebrow mono">SCI 在投 · 第一作者 · 2026.09 – 2026.10</div>
+          <h3>ViRTA: Toward Reliable Token-Patch Matching for Multimodal Fake News Detection</h3>
+        </div>
+        <button type="button" class="modal-close" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body">
+        <p>
+          针对多模态虚假信息检测中“高斯模糊导致视觉 patch 退化”与“实体一致型样本语义冲突难识别”两大问题，在跨模态匹配前联合优化图文表征：
+        </p>
+        <p>
+          <strong>1. 视觉 Patch 恢复模块（VPRM）</strong>：在 CLIP ViT 编码器第 4/8/12 层嵌入双分支恢复模块（Flickr2K 特征级恢复预训练 + Group-Spatial Gate 门控残差融合），并在下游端到端联合微调。
+        </p>
+        <p>
+          <strong>2. 自适应 Token 聚合模块（ATM）与融合</strong>：通过可学习软聚合压缩冗余 token/patch 为上下文增强单元，并基于双向 token-patch 匹配分数生成样本自适应权重融合多模态特征。
+        </p>
+        <p>
+          <strong>实测结果</strong>：10 折交叉验证下，<strong>Weibo 准确率 95.2%</strong>、<strong>GossipCop 89.1%</strong>（Fake-News F1 70.9%，超最强基线 +8.0%）；随机高斯模糊下准确率仅降 <strong>0.5% / 0.2%</strong>（对比基线暴跌 8.6~13.3%）；在 200 对实体一致反事实样本上方向敏感度 PWR 提升至 <strong>66.0%</strong>（McNemar's test <code>p = 0.0183</code>）。
+        </p>
+      </div>
+      <div class="modal-footer">
+        <a class="inline-link mono" href="https://github.com/wangsixuan709-rgb/ViRTA" target="_blank" rel="noopener noreferrer">
+          github.com/wangsixuan709-rgb/ViRTA ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 详情弹窗：SMNet -->
+  <div class="modal-backdrop" id="modal-smnet" hidden>
+    <div class="modal-panel" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <div>
+          <div class="modal-eyebrow mono">SCI 在投 · 学生第一作者 · 2025.11 – 2026.03</div>
+          <h3>SMNet: State Space-Enhanced Multi-Scale Feature Fusion Network for Pulmonary Nodule Detection in 3D Chest CT</h3>
+        </div>
+        <button type="button" class="modal-close" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body">
+        <p>
+          针对 3D 胸部 CT 中微小结节、近血管与近胸膜结节漏检问题，构建 <strong>CNN-Transformer-Mamba</strong> 混合检测网络：
+        </p>
+        <p>
+          <strong>1. 编码端 Mamba 长距离依赖建模</strong>：缓解 3D CNN 卷积核局部感受野受限导致的细节特征丢失与漏检问题。
+        </p>
+        <p>
+          <strong>2. 解码端多尺度聚合</strong>：设计通道注意力 <strong>ACB</strong> 与多尺度聚合跳跃连接 <strong>MSAL</strong>，融合相邻层级特征，提升空间恢复能力与背景噪声抑制效果。
+        </p>
+        <p>
+          <strong>实测结果</strong>：在 LUNA16 888 例 CT 扫描上完成 10 折交叉验证，取得 <strong>CPM 91.09</strong>，0.125 FPs/scan 下灵敏度达 <strong>79.87%</strong>。
+        </p>
+      </div>
+      <div class="modal-footer">
+        <a class="inline-link mono" href="https://github.com/wangsixuan709-rgb/tic_net" target="_blank" rel="noopener noreferrer">
+          github.com/wangsixuan709-rgb/tic_net ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
