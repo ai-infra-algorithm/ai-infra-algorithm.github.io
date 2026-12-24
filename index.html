@@ -323,11 +323,12 @@
         <p>
           <strong>项目背景</strong>：基于 Triton + MLIR（<code>triton-shared</code>）构建面向 ARM64 CPU 的深度学习算子编译后端，针对降级与向量化阶段产生的冗余内存分配、拷贝及向量访存瓶颈进行系统优化。
         </p>
+        <div class="modal-subhead">核心贡献</div>
         <p>
-          <strong>MLIR 冗余访存消除 Pass 开发</strong>：基于 MLIR C++ 独立设计并实现 <code>EliminateRedundantMemrefCopy</code> 与 <code>EliminateRedundantVectorTransfers</code> 两个中端优化 Pass（约 1000 行 C++）。通过 <code>ReinterpretCast</code>/<code>SubView</code> 视图链分析、支配关系检查与 IR 提升（Hoisting），消除 <code>StructuredToMemref</code> 阶段多余的 <code>memref.alloc + copy</code>；结合 <code>ViewLikeOpInterface</code> 做读用户逃逸分析，消除向量化后的冗余 <code>vector.transfer_read/write</code>，并解决多类边界/掩码场景下的数值精度问题。
+          <strong>1. MLIR 冗余访存消除 Pass 开发</strong>：基于 MLIR C++ 独立设计并实现 <code>EliminateRedundantMemrefCopy</code> 与 <code>EliminateRedundantVectorTransfers</code> 两个中端优化 Pass（约 1000 行 C++）。通过 <code>ReinterpretCast</code>/<code>SubView</code> 视图链分析、支配关系检查与 IR 提升（Hoisting），消除 <code>StructuredToMemref</code> 阶段多余的 <code>memref.alloc + copy</code>；结合 <code>ViewLikeOpInterface</code> 做读用户逃逸分析，消除向量化后的冗余 <code>vector.transfer_read/write</code>，并解决多类边界/掩码场景下的数值精度问题。
         </p>
         <p>
-          <strong>SVE 分块调优与运行时排障</strong>：在 SVE Transform Dialect 流水线中调整二级分块策略；排查并修复 CPU C++ Launcher（CPython 扩展 + OpenMP）中 <code>num_threads</code> 元数据解析缺陷及 <code>testing.py</code> 计时 Hook 误差；建立 3~5 步 Warm-up 标准化评测规范，并构建覆盖 10 类核心算子（GEMM/BMM/Reduce/Cumsum/Transpose 等）的端到端精度与性能回归验证集。
+          <strong>2. SVE 分块调优与运行时排障</strong>：在 SVE Transform Dialect 流水线中调整二级分块策略；排查并修复 CPU C++ Launcher（CPython 扩展 + OpenMP）中 <code>num_threads</code> 元数据解析缺陷及 <code>testing.py</code> 计时 Hook 误差；建立 3~5 步 Warm-up 标准化评测规范，并构建覆盖 10 类核心算子（GEMM/BMM/Reduce/Cumsum/Transpose 等）的端到端精度与性能回归验证集。
         </p>
         <p>
           <strong>优化效果</strong>：多维度矩阵乘法 CPU 吞吐量净提升 <strong>80~135 GFLOPS</strong>，测试集全部算子与 PyTorch <strong>100% 精度对齐</strong>。

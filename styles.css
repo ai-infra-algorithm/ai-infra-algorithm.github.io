@@ -769,6 +769,15 @@ code {
   color: var(--text-main);
 }
 
+.modal-subhead {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--brand);
+  padding: 6px 0 2px;
+  border-top: 1px dashed var(--border);
+  margin-top: 2px;
+}
+
 .modal-footer {
   padding: 13px 24px 16px;
   background: #f8f9fc;
